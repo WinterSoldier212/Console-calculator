@@ -137,7 +137,6 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Expression.h" />
-    <ClInclude Include="LongDouble.h" />
     <ClInclude Include="stdafx.h" />
     <ClInclude Include="Token.h" />
   </ItemGroup>
